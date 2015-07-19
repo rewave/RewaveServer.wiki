@@ -1,0 +1,1 @@
+http://forum.ucoin.io/t/install-for-developers-ubuntu-14-04/110
